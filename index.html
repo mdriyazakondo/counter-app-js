@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Counter</title>
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <h1 id="counter">0</h1>
+    <div class="count">
+      <button id="increase">Increase</button>
+      <button id="rest">Reset</button>
+      <button id="decrease">Decrease</button>
+    </div>
+
+    <!-- <script>
+      const counter = document.getElementById("counter");
+      const increase = document.getElementById("increase");
+      const rest = document.getElementById("rest");
+      const decrease = document.getElementById("decrease");
+
+      let count = 0;
+
+      // শুরুতেই disable করে দিচ্ছি (কারণ count=0)
+      decrease.disabled = true;
+
+      increase.addEventListener("click", () => {
+        count++;
+        counter.innerText = count;
+
+        if (count > 0) {
+          decrease.disabled = false;
+        }
+      });
+
+      decrease.addEventListener("click", () => {
+        count--;
+        counter.innerText = count;
+
+        if (count <= 0) {
+          decrease.disabled = true;
+        }
+      });
+
+      rest.addEventListener("click", () => {
+        count = 0;
+        counter.innerText = count;
+
+        if (count <= 0) {
+          decrease.disabled = true;
+        }
+      });
+    </script> -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

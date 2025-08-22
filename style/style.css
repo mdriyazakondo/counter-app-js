@@ -1,0 +1,38 @@
+body {
+  text-align: center;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+#counter {
+  font-size: 48px;
+  font-weight: bold;
+  color: green;
+}
+.count {
+}
+#increase,
+#decrease,
+#rest {
+  padding: 10px 30px;
+  /* background-color: green; */
+  /* color: white; */
+  border: none;
+  font-size: 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#increase {
+  background-color: green;
+  color: white;
+}
+#rest {
+  background-color: red;
+  color: white;
+}
+/* #decrease {
+  background-color: gray;
+} */
